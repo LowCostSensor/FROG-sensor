@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use FROG, please cite the article below."
+title: "FROG - low-cost fluorometer for chlorophyll-a and turbidity"
+type: software
+license: GPL-3.0
+repository-code: "https://github.com/LowCostSensor/FROG-sensor"
+version: 2.1.0
+date-released: 2026-12-11
+authors:
+  - family-names: Cirrone
+    given-names: Riccardo Gaetano
+preferred-citation:
+  type: article
+  title: "Toward scalable freshwater monitoring: an open-source sensor for chlorophyll-a fluorescence and turbidity"
+  authors:
+    - family-names: Cirrone
+      given-names: Riccardo Gaetano
+    - family-names: Vesprini
+      given-names: Francesco
+    - family-names: González
+      given-names: Óscar
+    - family-names: Boldrini
+      given-names: Amedeo
+    - family-names: Polvani
+      given-names: Alessio
+    - family-names: Liu
+      given-names: Xinyu
+    - family-names: Witter
+      given-names: Anna
+    - family-names: Galgani
+      given-names: Luisa
+    - family-names: Loiselle
+      given-names: Steven Arthur
+  journal: "Environmental Science: Advances"
+  year: 2026
+  volume: 5
+  start: 2587
+  end: 2596
+  doi: "10.1039/d6va00290k"

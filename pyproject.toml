@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frog-sensor"
+dynamic = ["version"]
+description = "FROG firmware: low-cost Raspberry Pi fluorometer for chlorophyll-a and turbidity (lock-in detection)"
+readme = "docs/pypi.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{ name = "Riccardo Gaetano Cirrone" }]
+requires-python = ">=3.9"
+keywords = ["fluorometer", "chlorophyll", "turbidity", "lock-in", "raspberry-pi", "citizen-science", "water-quality"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Chemistry",
+]
+# Hardware libraries only on the Raspberry Pi: on a PC the package installs for --simulate tests.
+dependencies = [
+    "numpy",
+    "smbus2; platform_system == 'Linux' and platform_machine in 'aarch64 armv7l armv6l'",
+    "RPi.GPIO; platform_system == 'Linux' and platform_machine in 'aarch64 armv7l armv6l'",
+    "RPLCD>=1.3; platform_system == 'Linux' and platform_machine in 'aarch64 armv7l armv6l'",
+]
+
+[project.optional-dependencies]
+diag = ["pandas", "openpyxl", "matplotlib"]
+
+[project.scripts]
+frog-field = "frog_field:main"
+frog-cal = "frog_cal:main"
+frog-selftest = "frog_core:main"
+frog-locktest = "frog_locktest:main"
+frog-service = "frog_service:main"
+
+[project.urls]
+Homepage = "https://github.com/LowCostSensor/FROG-sensor"
+Documentation = "https://github.com/LowCostSensor/FROG-sensor/tree/main/docs"
+Changelog = "https://github.com/LowCostSensor/FROG-sensor/blob/main/CHANGELOG.md"
+Paper = "https://doi.org/10.1039/d6va00290k"
+
+[tool.setuptools]
+package-dir = { "" = "firmware" }
+py-modules = ["frog_core", "frog_cal", "frog_field", "frog_locktest", "frog_service"]
+
+[tool.setuptools.dynamic]
+version = { attr = "frog_core.VERSION" }

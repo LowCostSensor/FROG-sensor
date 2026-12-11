@@ -13,7 +13,7 @@ import requests
 import os
 
 # --- ThingSpeak Configuration ---
-THINGSPEAK_API_KEY = "GHRZMABOQG7DIAWQ"
+THINGSPEAK_API_KEY = ""  # redacted: put your own Write API key here, never commit it
 THINGSPEAK_URL = "https://api.thingspeak.com/update"
 
 # --- File Storage Configuration ---

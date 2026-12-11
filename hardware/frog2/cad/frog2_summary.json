@@ -1,0 +1,343 @@
+{
+  "outer_mm": [
+    84.8,
+    75.3,
+    44.0
+  ],
+  "height_with_cap_mm": 63.1,
+  "box_volume_cm3": 281.0,
+  "part_volume_cm3": {
+    "base": 38.2,
+    "optical_block": 11.64,
+    "lid": 6.6,
+    "cap": 2.4,
+    "button_carrier": 0.22,
+    "star_clamp": 2.29,
+    "ir_key": 0.2,
+    "pd_key": 0.51
+  },
+  "total_part_volume_cm3": 62.06,
+  "mass_upper_bound_g": 77.0,
+  "valid": {
+    "base": true,
+    "optical_block": true,
+    "lid": true,
+    "cap": true,
+    "button_carrier": true,
+    "star_clamp": true,
+    "ir_key": true,
+    "pd_key": true
+  },
+  "n_solids": {
+    "base": 1,
+    "optical_block": 1,
+    "lid": 1,
+    "cap": 1,
+    "button_carrier": 1,
+    "star_clamp": 1,
+    "ir_key": 1,
+    "pd_key": 1
+  },
+  "loose_pieces": [],
+  "in_y_front": 35.6,
+  "seat_z": 14.0,
+  "beam_z": 29.0,
+  "star_face_to_cuvette_mm": 4.55,
+  "led_die_to_cuvette_outer_mm": 3.78,
+  "ir_tip_to_cuvette_mm": 0.55,
+  "pd_window_to_cuvette_mm": 2.45,
+  "plunger_above_lid_mm": 1.5,
+  "interference": [],
+  "expected_contacts": {
+    "star_vs_clamp_mm3": 27.24,
+    "star_vs_clamp_mm3_max": 34.31
+  },
+  "param_status": {
+    "CUV_H": [
+      "USER",
+      "46 mm confirmed"
+    ],
+    "BEAM_ABOVE_SEAT": [
+      "USER",
+      "15 mm confirmed; needs >= ~2 mL in a 10 mm cuvette"
+    ],
+    "LED_POCKET_D": [
+      "USER",
+      "fDOM v2.2: 21.5 fitted the real star (20.8 did not)"
+    ],
+    "SOLDER_D": [
+      "FDOM",
+      "3.5 mm as fDOM v2.2.1 led_mount_exc (user: replicate the fDOM mount)"
+    ],
+    "CLAMP_SCR": [
+      "DESIGN",
+      "fDOM positions moved: the fDOM upper screw (dz +14.5) would be above the lid"
+    ],
+    "LEDB_W": [
+      "DESIGN",
+      "fDOM 23.0 + 4.0 for the moved clamp screws (heads inside the plate, insert 0.97 from the pocket)"
+    ],
+    "NOSE_OD": [
+      "DESIGN",
+      "not in fDOM: axial front stop for the star (the fDOM pocket has none)"
+    ],
+    "IR_LEN": [
+      "USER",
+      "datasheet drawing sent by the user: 5.0 body, 5.8 x 1.0 flange, 7.7 flange top -> tip, leads 0.5 sq at 2.54"
+    ],
+    "AP_DET": [
+      "DESIGN",
+      "aperture in front of the filter"
+    ],
+    "FILT_SLOT_D": [
+      "DESIGN",
+      "FILT_D + 0.6: same radial clearance as fDOM (FILT_CLR 0.30); filter tolerance not in the datasheet"
+    ],
+    "FILT_SLOT_T": [
+      "DESIGN",
+      "FILT_T + 0.4: thin FDM slots print narrow; check on the pilot print"
+    ],
+    "ADS_X0": [
+      "DESIGN",
+      ""
+    ],
+    "BTN_H": [
+      "TO_CONFIRM",
+      "6x6 tact switch height (Gikfun); plunger sticks out BTN_H - 3.5"
+    ],
+    "STATUS_LED_POS": [
+      "USER",
+      "status LEDs not needed any more (v0.3): no holes in the lid"
+    ],
+    "ADS_Y_HDR": [
+      "USER",
+      "header soldered pins up (confirmed); board moved to the back of the optical zone"
+    ]
+  },
+  "params": {
+    "WALL": 1.6,
+    "FLOOR": 1.6,
+    "LID_T": 1.6,
+    "CORNER_R": 3.0,
+    "IN_X": 81.6,
+    "IN_Y_BACK": 36.5,
+    "H_TOTAL": 44.0,
+    "CUV": 12.5,
+    "CUV_H": 46.0,
+    "CUV_CLR": 0.25,
+    "PROTRUDE": 16.0,
+    "BEAM_ABOVE_SEAT": 15.0,
+    "COLLAR_H": 6.0,
+    "WELL_WALL": 1.2,
+    "WELL_X": 18.6,
+    "WELL_Y": 22.75,
+    "PAD_H": 1.2,
+    "PAD_D": 8.0,
+    "BLOCK_LID_CLR": 0.4,
+    "TOP_GAP": 0.3,
+    "STAR_T": 1.64,
+    "STAR_DOME": 2.21,
+    "EXC_WALL": 0.8,
+    "SOLDER_D": 3.5,
+    "LED_POCKET_D": 21.5,
+    "CLAMP_T": 2.5,
+    "CLAMP_BOSS": 1.5,
+    "STAR_PRELOAD": 0.1,
+    "LEDB_W": 27.0,
+    "CLAMP_SCR": [
+      [
+        -10.0,
+        -9.4
+      ],
+      [
+        10.0,
+        9.4
+      ]
+    ],
+    "CLAMP_INS_D": 6.5,
+    "CLAMP_CB": [
+      6.2,
+      1.8
+    ],
+    "WIRE_CH_W": 10.0,
+    "NOSE_OD": 10.0,
+    "NOSE_ID": 7.6,
+    "HOUSING_WALL": 1.2,
+    "IR_BORE": 5.15,
+    "IR_FLANGE_D": 6.2,
+    "IR_FLANGE_T": 1.0,
+    "IR_LEN": 8.7,
+    "IR_TIP_GAP": 0.3,
+    "IR_LEAD_PITCH": 2.54,
+    "PD_CAN_D": 8.1,
+    "PD_CAN_H": 3.55,
+    "PD_FL_D": 9.1,
+    "PD_FL_T": 0.55,
+    "PD_LEAD_PITCH": 5.08,
+    "PD_BORE": 9.5,
+    "PD_TAB_D": 11.0,
+    "PD_WALL": 0.8,
+    "AP_DET": 9.0,
+    "FILT_D": 12.5,
+    "FILT_T": 1.0,
+    "FILT_SLOT_D": 13.1,
+    "FILT_SLOT_T": 1.4,
+    "CLIP_T": 1.6,
+    "CLIP_SLOT_T": 1.75,
+    "CLIP_BEHIND": 1.2,
+    "LEAD_NOTCH": 1.6,
+    "LCD_PCB": [
+      80.0,
+      36.0,
+      1.7
+    ],
+    "LCD_HOLE": [
+      37.8,
+      15.8
+    ],
+    "LCD_BEZEL_X": [
+      -35.65,
+      35.65
+    ],
+    "LCD_BEZEL_Z": [
+      -12.0,
+      14.8
+    ],
+    "LCD_STANDOFF": 3.0,
+    "LCD_POST_D": 6.0,
+    "RPI_HOLES": [
+      29.0,
+      11.5
+    ],
+    "RPI_CX_IN": 40.5,
+    "RPI_INTO_BACK": 20.5,
+    "RPI_STANDOFF": 2.5,
+    "RPI_PCB_T": 1.6,
+    "PWR_CUT": [
+      12.0,
+      8.0
+    ],
+    "ADS_X0": 44.0,
+    "ADS_Y_HDR": 31.0,
+    "ADS_STANDOFF": 4.0,
+    "ADS_HOLE_PILOT": 2.2,
+    "BTN_H": 5.0,
+    "BTN_BODY": 6.2,
+    "BTN_HOLE": 6.6,
+    "BTN_POS": [
+      44.0,
+      9.5
+    ],
+    "CARRIER_T": 1.6,
+    "STATUS_LED_D": 5.0,
+    "STATUS_LED_LEN": 8.7,
+    "STATUS_LED_OUT": 1.5,
+    "STATUS_LED_POS": [],
+    "INSERT_D": 4.0,
+    "INSERT_L": 6.0,
+    "M3_CLR": 3.4,
+    "M3_HEAD": 6.3,
+    "M2_CLR": 2.4,
+    "M2_HEAD": 4.0,
+    "M2_PILOT": 1.7,
+    "FRONT_POSTS": [
+      [
+        3.5,
+        3.5
+      ],
+      [
+        78.1,
+        3.5
+      ]
+    ],
+    "FRONT_POST_D": 7.0,
+    "DUPONT_L": 14.5,
+    "WIRE_BEND": 6.0,
+    "LEAD_KO": 5.0,
+    "CAP_CLR": 0.3,
+    "CAP_WALL": 1.6,
+    "CAP_ROOF": 1.6,
+    "CAP_HEADROOM": 1.5
+  },
+  "plate": {
+    "layout": {
+      "lid": {
+        "x": 0.0,
+        "y": 0.0,
+        "size": [
+          84.8,
+          75.3,
+          4.6
+        ]
+      },
+      "base": {
+        "x": 90.8,
+        "y": 0.0,
+        "size": [
+          84.8,
+          75.3,
+          42.4
+        ]
+      },
+      "optical_block": {
+        "x": 181.6,
+        "y": 0.0,
+        "size": [
+          32.4,
+          29.2,
+          47.2
+        ]
+      },
+      "cap": {
+        "x": 220.0,
+        "y": 0.0,
+        "size": [
+          19.2,
+          19.2,
+          19.1
+        ]
+      },
+      "button_carrier": {
+        "x": 0.0,
+        "y": 81.3,
+        "size": [
+          18.0,
+          9.0,
+          3.1
+        ]
+      },
+      "star_clamp": {
+        "x": 24.0,
+        "y": 81.3,
+        "size": [
+          27.6,
+          27.0,
+          4.1
+        ]
+      },
+      "pd_key": {
+        "x": 57.6,
+        "y": 81.3,
+        "size": [
+          12.9,
+          7.0,
+          18.3
+        ]
+      },
+      "ir_key": {
+        "x": 76.4,
+        "y": 81.3,
+        "size": [
+          16.7,
+          8.0,
+          1.6
+        ]
+      }
+    },
+    "fits_bed": "True",
+    "bed": [
+      256.0,
+      256.0
+    ]
+  }
+}

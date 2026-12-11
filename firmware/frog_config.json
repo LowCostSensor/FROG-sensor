@@ -1,0 +1,31 @@
+{
+  "_comment": "FROG defaults (built into frog_core.py). To change a setting create ~/FROG/frog_config.json with only the keys you change. Files go to ~/FROG/ (or $FROG_HOME).",
+  "led_gpio": {
+    "chl": 18,
+    "turb": 23
+  },
+  "button_gpio": 24,
+  "long_press_s": 3.0,
+  "i2c_bus": 1,
+  "ads_addr": 72,
+  "ads_pga": 4,
+  "ads_dr": 7,
+  "ads_channel": 0,
+  "f_mod": 13.0,
+  "duty": 0.5,
+  "t_dark": 2.0,
+  "t_warmup": 2.0,
+  "t_mod": 5.0,
+  "guard_s": 0.003,
+  "z_reject": 2.9,
+  "repeats": 3,
+  "lcd_bus": 3,
+  "lcd_addr": 39,
+  "thingspeak": {
+    "enabled": false,
+    "api_key": "",
+    "url": "https://api.thingspeak.com/update",
+    "field_chl": 1,
+    "field_turb": 2
+  }
+}
