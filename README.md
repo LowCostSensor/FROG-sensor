@@ -12,7 +12,7 @@ saved on the SD card and, optionally, uploaded to ThingSpeak. It is designed for
   <img src="hardware/frog2/renders/02_closed_iso.png" width="300" alt="FROG v2.1.0 enclosure, closed">
 </p>
 <p align="center"><em>FROG v2.1.0: 84.8 × 75.3 × 44 mm, powered from a USB power bank.
-Build guide: <a href="docs/1-build.md">docs/1-build.md</a>.</em></p>
+Build guide: <a href="docs/1-build.md">docs/1-build.md</a> · <a href="docs/pdf/FROG_v2.1.0_manual.pdf">full manual (PDF)</a>.</em></p>
 
 **Build your own FROG.** We can support the assembly of FROG sensors for research or educational
 purposes. Users only need to cover component and shipping costs. Contact below.
@@ -33,14 +33,17 @@ frozen in the v.2.0.0 release.
 
 ## Getting started
 
-1. **Build it:** [docs/1-build.md](docs/1-build.md). Print the enclosure, mount the optics, wire the Pi.
-2. **Set up the Raspberry Pi:** [docs/2-raspberry-setup.md](docs/2-raspberry-setup.md). OS, I²C,
-   firmware (`pipx install frog-sensor`), start at power-on.
-3. **Calibrate:** [docs/3-calibration.md](docs/3-calibration.md). Standards, fit, checks.
-4. **Measure in the field:** [docs/4-field-use.md](docs/4-field-use.md). Button, LCD messages, results file.
+| Step | Guide | PDF |
+|---|---|---|
+| 1. **Build it:** print the enclosure, mount the optics, wire the Pi | [docs/1-build.md](docs/1-build.md) | [PDF](docs/pdf/FROG_1_build_guide.pdf) |
+| 2. **Set up the Raspberry Pi:** OS, I²C, firmware (`pipx install frog-sensor`), start at power-on | [docs/2-raspberry-setup.md](docs/2-raspberry-setup.md) | [PDF](docs/pdf/FROG_2_raspberry_setup.pdf) |
+| 3. **Calibrate:** standards, fit, checks | [docs/3-calibration.md](docs/3-calibration.md) | [PDF](docs/pdf/FROG_3_calibration.pdf) |
+| 4. **Measure in the field:** button, LCD messages, results file | [docs/4-field-use.md](docs/4-field-use.md) | [PDF](docs/pdf/FROG_4_field_use.pdf) |
+| How a reading is made | [docs/5-measurement-protocol.md](docs/5-measurement-protocol.md) | [PDF](docs/pdf/FROG_5_measurement_protocol.pdf) |
+| Problems | [docs/troubleshooting.md](docs/troubleshooting.md) | [PDF](docs/pdf/FROG_6_troubleshooting.pdf) |
 
-How a reading is made: [docs/5-measurement-protocol.md](docs/5-measurement-protocol.md).
-Problems: [docs/troubleshooting.md](docs/troubleshooting.md).
+**All guides in one file, to print or read offline:**
+[FROG v2.1.0 manual (PDF)](docs/pdf/FROG_v2.1.0_manual.pdf).
 
 ## Repository map
 
@@ -49,7 +52,7 @@ Problems: [docs/troubleshooting.md](docs/troubleshooting.md).
 | [`firmware/`](firmware/) | v2.1.0 software: lock-in core, field program, calibration, lock-in test, boot service |
 | [`hardware/frog2/`](hardware/frog2/) | enclosure v2.0.1 CAD (STEP, STL, 3MF, parametric CadQuery script), bill of materials, wiring |
 | [`Component_datasheets/`](Component_datasheets/) | component datasheets |
-| [`docs/`](docs/) | build, setup, calibration, field and protocol guides; drawings |
+| [`docs/`](docs/) | build, setup, calibration, field and protocol guides; drawings; PDF versions in [`docs/pdf/`](docs/pdf/) (`docs/make_pdfs.py`) |
 | [`legacy/v2.0.0/`](legacy/v2.0.0/) | v2.0.0 measurement and calibration scripts |
 | `Open_data.xlsx` | data of the paper |
 

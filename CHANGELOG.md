@@ -31,7 +31,7 @@ New enclosure, new firmware, first release on PyPI (`frog-sensor`).
 
 ### Documentation
 - Build guide with drawings, Raspberry Pi setup from scratch, calibration, field use, measurement
-  protocol, troubleshooting.
+  protocol, troubleshooting; PDF versions in `docs/pdf/`, one per guide and the whole manual.
 
 ### Removed
 - v2.0.0 scripts moved to `legacy/v2.0.0/`, with the ThingSpeak key removed.
