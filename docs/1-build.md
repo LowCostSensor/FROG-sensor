@@ -1,6 +1,6 @@
 # 1 · Build FROG
 
-Pictures first, words second. Parts list, print settings and the full wiring table:
+Parts list, print settings and the full wiring table:
 [hardware/frog2/README.md](../hardware/frog2/README.md). Time: about 2 h, plus printing.
 
 **Tools:** soldering iron (also for the heat-set inserts), solder, heat-shrink tube, Phillips/hex
@@ -10,7 +10,7 @@ drivers for M2 and M3, small side cutters, tweezers.
 
 <p align="center"><img src="images/build/build_00_parts.png" width="760" alt="Printed parts"></p>
 
-- Print `hardware/frog2/cad/frog2_plate.3mf` in **black matte PLA**, no supports. The inside of
+- Print `hardware/frog2/cad/frog2_plate.3mf` in **black matte PLA**, with **tree supports** enabled in the slicer. The inside of
   the box is part of the optics: use black, matte filament only.
 - Slide the cuvette into the optical block: it must go in and out without force and without play.
   **Do not sand the well:** sanding makes it shiny.

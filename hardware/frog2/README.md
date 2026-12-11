@@ -44,11 +44,11 @@ RG‑630 filter $39.42; the whole v2.0.0 instrument cost $99.05.
 
 ## Printing
 
-- Plate: `cad/frog2_plate.3mf` (all 8 parts, oriented, no supports). `cad/frog2_pilot_plate.3mf`
+- Plate: `cad/frog2_plate.3mf` (all 8 parts, oriented). `cad/frog2_pilot_plate.3mf`
   prints only the optical block, star clamp, keys and cap, to check the fit of the cuvette, filter, LEDs and
   photodiode before printing the rest.
-- Black matte PLA, 0.4 mm nozzle, 0.20 mm layers, 4 walls, 15 % gyroid infill, no supports
-  (settings of PRATICO 3).
+- Black matte PLA, 0.4 mm nozzle, 0.20 mm layers, 4 walls, 15 % gyroid infill (settings of PRATICO 3),
+  **tree supports** enabled in the slicer.
 - **Cuvette well:** the cuvette must slide in without force and without play (0.25 mm clearance per
   side, `CUV_CLR`). Don't sand the well: sanding makes it shiny.
 - **Filter slot:** Ø 13.1 × 1.4 mm for a Ø 12.5 × 1 mm filter (`FILT_SLOT_D`, `FILT_SLOT_T`), so
@@ -104,7 +104,7 @@ end).
 
 | File | Content |
 |---|---|
-| `frog2_plate.3mf` | all printable parts on one plate, oriented, no supports |
+| `frog2_plate.3mf` | all printable parts on one plate, oriented (print with tree supports) |
 | `frog2_pilot_plate.3mf` | optical block, star clamp, pd_key, ir_key, cap (fit test) |
 | `step/frog2_*.step` | the 8 parts: base, lid, optical_block, cap, star_clamp, pd_key, ir_key, button_carrier |
 | `stl/frog2_*.stl` | the same parts as STL |

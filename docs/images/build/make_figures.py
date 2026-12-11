@@ -213,8 +213,8 @@ def fig_parts(F, g, P, C):
              (P["ir_key"], NEW, (50 - g.ir_clip0, fy - g.yc, -g.Z_BLK)),
              (P["carrier"], NEW, (75 - g.p["BTN_POS"][0], fy - g.p["BTN_POS"][1], -g.carrier_bot))]
     img, pj = render(F, items, ISO)
-    fig, ax = canvas(img, "Printed parts: black matte PLA, no supports", 0)
-    note(ax, 30, 30, "Print  hardware/frog2/cad/frog2_plate.3mf\n0.4 mm nozzle, 0.2 mm layers, 4 walls, 15 % gyroid")
+    fig, ax = canvas(img, "Printed parts: black matte PLA, tree supports", 0)
+    note(ax, 30, 30, "Print  hardware/frog2/cad/frog2_plate.3mf\n0.4 mm nozzle, 0.2 mm layers, 4 walls, 15 % gyroid,\ntree supports enabled in the slicer")
     lab = [("base", (g.OUT_X * 0.15, g.OUT_Y * 0.1, g.Z_LIDB), (-90, 80)),
            ("lid", (g.OUT_X * 0.2, g.OUT_Y + 20 + g.OUT_Y * 0.9, g.p["LID_T"]), (-80, -60)),
            ("optical block", (g.OUT_X + 20 + (g.xc - g.x_hous), 10 + g.yc, g.Z_COLLAR - g.Z_BLK), (90, -70)),
